@@ -352,7 +352,7 @@ with st.sidebar:
         help="Enter any chat model ID enabled for your Groq account.",
     ).strip() or DEFAULT_MODEL
 
-    st.caption("Example: openai/gpt-oss-120b or llama-3.3-70b-versatile")
+    st.caption("Example: openai/gpt-oss-20b")
 
     st.markdown("---")
     st.markdown("### 🔎 Retrieval settings")
